@@ -1,5 +1,17 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   aff_first_param.c                                  :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: nd-abreu <nd-abreu@student.42porto.com>    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 18:39:10 by nd-abreu          #+#    #+#             */
+/*   Updated: 2026/11/12 00:48:31 by nd-abreu         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <unistd.h>
-int main(int argc, char **argv)
+int main (int argc, char  **argv)
 {
     int i;
     i = 0;
@@ -12,13 +24,6 @@ int main(int argc, char **argv)
 
     while(argv[1][i] != '\0');
     {
-
-
-
+        // todo
     }
-
-
-
-
 }
-
