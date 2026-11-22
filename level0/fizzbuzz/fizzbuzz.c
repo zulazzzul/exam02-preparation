@@ -1,7 +1,7 @@
 #include <unistd.h>
-void putnbr( int n)
+void    putnbr(int n)
 {
-    char c;
+    char    c;
 
     if(n > 9)
     {
@@ -12,9 +12,9 @@ void putnbr( int n)
     {
         c = '0' + n;
         write(1, &c, 1);
-
     }
 }
+
 int main(void)
 {
     int i;
@@ -34,4 +34,5 @@ int main(void)
         write(1, "\n", 1);
         i++;
     }
+    return (0);
 }
