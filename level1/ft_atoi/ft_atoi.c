@@ -8,5 +8,13 @@ int ft_atoi(const char *str)
     sign = 1;
     n = 0;
 
-    while(str[i] == ' ' || (str[i] >= 9 && str[i]
-    #TODO
+    while(str[i] == ' ' || (str[i] >= 9 && str[i] <= 13)
+    {
+        i++;
+    }
+    if(str[i] == '-')
+        sign = -1;
+    if(str[i] == '-' || str[i] == '+')
+        i++;
+    while(
+
