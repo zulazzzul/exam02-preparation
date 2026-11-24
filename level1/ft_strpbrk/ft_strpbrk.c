@@ -7,17 +7,17 @@ char *ft_strpbrk(const char *s1, const char *s2)
     while(s1[i] != '\0')
     {
         j = 0;
-        while( s2[j] != '\0')
+        while(s2[j] != '\0')
         {
             if(s1[i] == s2[j])
             {
-                return ((char *) &s1[i]);
+                return ((char *)&s1[i]);
             }
             j++;
         }
         i++;
     }
-    return(0);
+    return (0);
 }
 
 #include <stdio.h>
@@ -25,11 +25,11 @@ char *ft_strpbrk(const char *s1, const char *s2)
 
 int main(void)
 {
-    printf("%s\n", ft_strpbrk("hello world", "ow"));
-    printf("%s\n", strpbrk("hello world", "ow"));
+    printf("ft_strpbrk: %s\n", ft_strpbrk("hello world", "ow"));
+    printf("strpbrk:    %s\n", strpbrk("hello world", "ow"));
     if (ft_strpbrk("hello","xyz") == 0)
     {
-        printf("NULL\n");
+        printf("ft_strpbrk with no match: NULL\n");
     }
     return(0);
 }
