@@ -16,5 +16,10 @@ int ft_atoi(const char *str)
         sign = -1;
     if(str[i] == '-' || str[i] == '+')
         i++;
-    while(
-
+    while(str[i] >= '0' && str[i] <= '9')
+    {
+        n = n * 10 + (str[i] - '0');
+        i++;
+    }
+    return(n * sign);
+}
