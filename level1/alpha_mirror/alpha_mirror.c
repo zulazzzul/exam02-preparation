@@ -6,7 +6,7 @@
 /*   By: nd-abreu <nd-abreu@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 18:41:47 by nd-abreu          #+#    #+#             */
-/*   Updated: 2026/11/21 20:31:40 by nd-abreu         ###   ########.fr       */
+/*   Updated: 2026/11/25 19:44:13 by nd-abreu         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,3 +38,4 @@ int main(int argc,char **argv)
     write(1, "\n", 1);
     return(0);
 }
+// A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
