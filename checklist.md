@@ -26,14 +26,14 @@ Level 1
 - [x] camel_to_snake
 - [x] do_op
 - [x] ft_atoi
-- [x] ft_strchr
-- [x] ft_strcmp
-- [x] ft_strcspn
-- [x] ft_strdup
-- [x] ft_strpbrk
-- [x] ft_strrev
-- [x] ft_strspn
-- [x] inter
+- [?] ft_strchr
+- [?] ft_strcmp
+- [?] ft_strcspn
+- [?] ft_strdup
+- [?] ft_strpbrk
+- [?] ft_strrev
+- [?] ft_strspn
+- [?] inter
 - [ ] is_power_of_2
 - [ ] last_word
 - [ ] max
@@ -42,7 +42,7 @@ Level 1
 - [x] snake_to_camel
 - [ ] swap_bits
 - [ ] union
-- [ ] wdmatch
+- [?] wdmatch
 
 Level 2
 
