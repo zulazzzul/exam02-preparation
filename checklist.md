@@ -34,15 +34,15 @@ Level 1
 - [?] ft_strrev
 - [?] ft_strspn
 - [?] inter
-- [ ] is_power_of_2
-- [ ] last_word
+- [x] is_power_of_2
+- [x] last_word
 - [ ] max
 - [ ] print_bits
 - [ ] reverse_bits
 - [x] snake_to_camel
 - [ ] swap_bits
 - [ ] union
-- [?] wdmatch
+- [x] wdmatch
 
 Level 2
 
@@ -53,7 +53,7 @@ Level 2
 - [ ] ft_list_size
 - [ ] ft_range
 - [ ] ft_rrange
-- [ ] hidenp
+- [x] hidenp
 - [ ] lcm
 - [ ] paramsum
 - [ ] pgcd
