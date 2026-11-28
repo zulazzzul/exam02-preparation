@@ -23,7 +23,7 @@ char *ft_strpbrk(const char *s1, const char *s2)
 #include <stdio.h>
 #include <string.h>
 
-int main(void)
+/*int main(void)
 {
     printf("ft_strpbrk: %s\n", ft_strpbrk("hello world", "ow"));
     printf("strpbrk:    %s\n", strpbrk("hello world", "ow"));
@@ -33,4 +33,4 @@ int main(void)
     }
     return(0);
 }
-
+*/
