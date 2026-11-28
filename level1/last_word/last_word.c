@@ -9,7 +9,7 @@ int main(int ac, char **av)
 		return (0);
 	}
 	
-	// Percorre a string ate ao final (ate ao caracter nulo)
+	// Percorre a string ate ao final (enquanto n encontrar o caracter nulo)
 	while (av[1][i])
 	{
 		i++;
