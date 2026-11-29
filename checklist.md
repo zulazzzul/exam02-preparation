@@ -25,7 +25,7 @@ Level 1
 - [x] alpha_mirror
 - [x] camel_to_snake
 - [x] do_op
-- [x] ft_atoi
+- [x] ft_atoi #5
 - [?] ft_strchr
 - [?] ft_strcmp
 - [?] ft_strcspn
@@ -36,12 +36,12 @@ Level 1
 - [?] inter
 - [x] is_power_of_2
 - [x] last_word
-- [ ] max
-- [ ] print_bits
-- [ ] reverse_bits
+- [?] max
+- [ ] print_bits #2
+- [ ] reverse_bits #3
 - [x] snake_to_camel
-- [ ] swap_bits
-- [ ] union
+- [ ] swap_bits #4
+- [ ] union #1
 - [x] wdmatch
 
 Level 2
@@ -49,7 +49,7 @@ Level 2
 - [ ] add_prime_sum
 - [ ] epur_str
 - [ ] expand_str
-- [ ] ft_atoi_base
+- [ ] ft_atoi_base #6
 - [ ] ft_list_size
 - [ ] ft_range
 - [ ] ft_rrange
