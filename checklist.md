@@ -36,12 +36,12 @@ Level 1
 - [?] inter
 - [x] is_power_of_2
 - [x] last_word
-- [?] max
+- [x] max
 - [ ] print_bits #2
 - [ ] reverse_bits #3
 - [x] snake_to_camel
 - [ ] swap_bits #4
-- [ ] union #1
+- [x] union #1
 - [x] wdmatch
 
 Level 2

@@ -1,24 +1,26 @@
-int max( int *tab, unsigned int len)
+int max(int * tab, unsigned int len )
 {
-	unsigned int i;
-	int	result;
-	
+	unsigned int	i;
+	int		result;
+
 	if(len == 0)
 	{
-		return (0);
+		return(0);
 	}
 	i = 1;
 	result = tab[0];
-	while( i < len)
+	while (i < len)
 	{
-		if(tab[1] > result)
+		if(tab[i] > result)
 		{
 			result = tab[i];
 		}
 		i++;
 	}
 	return (result);
-}
+)
+	
+	
 	
 /* #include <stdio.h>
 int max(int *tab, unsigned int len);
