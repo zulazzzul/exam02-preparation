@@ -1,5 +1,5 @@
 
-Level 0
+Level 1
 
 - [x] aff_a
 - [x] aff_first_param
@@ -20,7 +20,7 @@ Level 0
 - [x] search_and_replace
 - [x] ulstr
 
-Level 1
+Level 2
 
 - [x] alpha_mirror
 - [x] camel_to_snake
@@ -33,18 +33,18 @@ Level 1
 - [?] ft_strpbrk
 - [?] ft_strrev
 - [?] ft_strspn
-- [?] inter
+- [x] inter
 - [x] is_power_of_2
 - [x] last_word
 - [x] max
-- [ ] print_bits #2
-- [ ] reverse_bits #3
+- [x] print_bits
+- [ ] reverse_bits
 - [x] snake_to_camel
-- [ ] swap_bits #4
-- [x] union #1
+- [ ] swap_bits
+- [x] union
 - [x] wdmatch
 
-Level 2
+Level 3
 
 - [ ] add_prime_sum
 - [ ] epur_str
@@ -62,7 +62,7 @@ Level 2
 - [ ] str_capitalizer
 - [ ] tab_mult
 
-Level 3
+Level 4
 
 - [ ] flood_fill
 - [ ] fprime
