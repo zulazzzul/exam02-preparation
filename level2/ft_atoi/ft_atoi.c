@@ -5,10 +5,6 @@ int ft_atoi(const char *str)
     int result = 0;
 
     i = 0;
-    while(str[i] == ' ' || (str[i] >= 9 && str[i] <= 13)
-    {
-        i++;
-    }
     if(str[i] == '-')
     {
         sign = -1;
