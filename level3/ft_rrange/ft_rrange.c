@@ -1,0 +1,21 @@
+#include <stdlib.h>
+int *ft_rrange(int start, int end)
+{
+	int i;
+	int len;
+	int *range;
+	
+	len = (end > start)? (end - start + 1) : (start - end + 1);
+	range = malloc(sizeof(int)* len);
+	
+	i = 0;
+	while(i < len)
+	{
+		if(end > start)
+			range[i] = end - 1;
+		else 
+			range[i] = end + 1;
+		i++;
+	}
+	return(range);
+}
