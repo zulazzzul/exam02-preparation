@@ -12,9 +12,9 @@ int *ft_rrange(int start, int end)
 	while(i < len)
 	{
 		if(end > start)
-			range[i] = end - 1;
+			range[i] = end - i;
 		else 
-			range[i] = end + 1;
+			range[i] = end + i;
 		i++;
 	}
 	return(range);
