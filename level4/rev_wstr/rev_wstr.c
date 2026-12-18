@@ -1,0 +1,77 @@
+#include <stdlib.h>
+#include <unistd.h>
+char **ft_split(char *str)
+{
+	int i;
+	int w;
+	int iw;
+	char **words = malloc(sizeof(char *)* 1001);
+	
+	
+	i = 0;
+	iw = 0;
+	
+	while(str[i])
+	{
+		if(str[i]  <= ' ')
+		{
+			i++;
+		}
+		else
+		{
+			words[w] = malloc(1001);
+			iw = 0;
+			while(str[i] > ' ')
+			{
+				words[w][iw] = str[i];
+				i++;
+				iw++;
+			}
+			words[w][iw] = '\0';
+			w++;
+		}
+		
+	}
+	words[w] = NULL;
+	return(words);
+}
+
+int main(int ac, char **av)
+{	
+	int w;
+	int iw; 
+	char **words;
+	
+	
+	if(ac != 2)
+	{
+		write(1, "\n", 1);
+		return(0);
+	}
+	
+	words = ft_split(av[1]);
+	w = 0;
+	while(words[w])
+	{
+		w++;
+	}
+	w--;
+	
+	while(w >= 0)
+	{	
+		iw = 0;
+		while(words[w][iw])
+		{
+			write(1, &words[w][iw], 1);
+			iw++;
+		}
+		if (w > 0)
+			write(1, " ", 1);
+		w--;
+	}
+	write(1, "\n", 1);
+	return(0);
+}
+
+
+// 1001 porque write null no final
