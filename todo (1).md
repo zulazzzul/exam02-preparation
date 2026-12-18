@@ -1,9 +1,9 @@
 # todo
 
 strings
-- [ ] ft_split
-- [ ] rev_wstr
-- [ ] rostring
+- [x] ft_split
+- [x] rev_wstr
+- [x] rostring
 
 linked lists
 - [ ] ft_list_foreach
