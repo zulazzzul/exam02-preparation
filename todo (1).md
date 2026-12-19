@@ -6,8 +6,8 @@ strings
 - [x] rostring
 
 linked lists
-- [ ] ft_list_foreach
-- [ ] sort_list
+- [x] ft_list_foreach
+- [x] sort_list
 - [ ] ft_list_remove_if
 
 numbers
