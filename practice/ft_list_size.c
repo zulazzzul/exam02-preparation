@@ -1,14 +1,13 @@
-#include "ft_list.h"
-
 int	ft_list_size(t_list *begin_list)
 {
 	int	size = 0;
-	t_size	*node = begin_list;
+	t_list	*node = begin_list;
 	
-	while(node)
+	while(*node)
 	{
 		size++;
-		node = node->next;
+		*node = node->next;
 	}
 	return(size);
 }
+

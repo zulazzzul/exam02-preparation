@@ -1,13 +1,13 @@
-#include "ft_list.h"
+#include "f_list.h"
 
-void ft_list_foreach(t_list *begin_list, void(*f)(void*))
+void	ft_list_foreach(t_list *begin_list, void (*f)(void *))
 {
-	t_list *node_ptr = begin_list;
+{
+	t_list 	*node = begin_list;
 	
 	while(*node)
 	{
-		f(node->data);
+		f(node->);
 		node = node->next;
 	}
-
 }
