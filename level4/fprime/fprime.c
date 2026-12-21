@@ -1,0 +1,37 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int ac, char **av)
+{
+	int n; // atoi(av[1]);
+	int factor;
+	
+	if(ac != 2)
+	{
+		printf("\n");
+		return(0);
+	}
+	
+	n = atoi(av[1]);
+	
+	if( n == 1)
+		printf("1");
+		
+	factor = 2;
+	while(factor <= n)
+	{
+		if(n % factor == 0)
+		{
+			printf("%d", factor);
+			if(factor != n)
+				printf("*");
+			n = n / factor;
+		}
+		else
+		{
+			factor++;
+		}
+	}
+	printf("\n");
+	return(0);	
+}

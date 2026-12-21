@@ -8,11 +8,11 @@ strings
 linked lists
 - [x] ft_list_foreach
 - [x] sort_list
-- [ ] ft_list_remove_if
+- [x] ft_list_remove_if
 
 numbers
-- [ ] sort_int_tab
-- [ ] fprime
+- [x] sort_int_tab
+- [x] fprime
 - [ ] ft_itoa
 
 logic
