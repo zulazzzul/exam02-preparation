@@ -1,48 +1,48 @@
 
 Level 1
 
-- [x] aff_a
+- [ ] aff_a
 - [x] aff_first_param
 - [x] aff_last_param
-- [x] aff_z
+- [ ] aff_z
 - [x] first_word
 - [x] fizzbuzz
 - [x] ft_putstr
 - [x] ft_strcpy
 - [x] ft_strlen
-- [ ] ft_swap
-- [x] maff_alpha
+- [x] ft_swap
+- [ ] maff_alpha
 - [ ] maff_revalpha
 - [x] repeat_alpha
-- [ ] rev_print
+- [x] rev_print
 - [x] rot_13
-- [ ] rotone
+- [x] rotone
 - [x] search_and_replace
 - [x] ulstr
 
 Level 2
 
-- [x] alpha_mirror
-- [x] camel_to_snake
-- [x] do_op
-- [x] ft_atoi #5
-- [?] ft_strchr
-- [?] ft_strcmp
-- [?] ft_strcspn
-- [?] ft_strdup
-- [?] ft_strpbrk
-- [?] ft_strrev
-- [?] ft_strspn
-- [x] inter
-- [x] is_power_of_2
+- [ ] alpha_mirror
+- [ ] camel_to_snake
+- [ ] do_op
+- [ ] ft_atoi #5
+- [ ] ft_strchr
+- [ ] ft_strcmp
+- [x] ft_strcspn
+- [x] ft_strdup
+- [ ] ft_strpbrk
+- [ ] ft_strrev
+- [ ] ft_strspn
+- [ ] inter
+- [ ] is_power_of_2
 - [x] last_word
-- [x] max
-- [x] print_bits
+- [ ] max
+- [ ] print_bits
 - [ ] reverse_bits
-- [x] snake_to_camel
+- [ ] snake_to_camel
 - [ ] swap_bits
-- [x] union
-- [x] wdmatch
+- [ ] union
+- [ ] wdmatch
 
 Level 3
 
@@ -53,7 +53,7 @@ Level 3
 - [ ] ft_list_size
 - [ ] ft_range
 - [ ] ft_rrange
-- [x] hidenp
+- [ ] hidenp
 - [ ] lcm
 - [ ] paramsum
 - [ ] pgcd
