@@ -2,23 +2,23 @@
 Level 1
 
 - [ ] aff_a
-- [x] aff_first_param
-- [x] aff_last_param
+- [ ] aff_first_param
+- [ ] aff_last_param
 - [ ] aff_z
-- [x] first_word
-- [x] fizzbuzz
-- [x] ft_putstr
-- [x] ft_strcpy
-- [x] ft_strlen
-- [x] ft_swap
+- [ ] first_word
+- [ ] fizzbuzz
+- [ ] ft_putstr
+- [ ] ft_strcpy
+- [ ] ft_strlen
+- [ ] ft_swap
 - [ ] maff_alpha
 - [ ] maff_revalpha
-- [x] repeat_alpha
-- [x] rev_print
-- [x] rot_13
-- [x] rotone
-- [x] search_and_replace
-- [x] ulstr
+- [ ] repeat_alpha
+- [ ] rev_print
+- [ ] rot_13
+- [ ] rotone
+- [ ] search_and_replace
+- [ ] ulstr
 
 Level 2
 
@@ -28,14 +28,14 @@ Level 2
 - [ ] ft_atoi #5
 - [ ] ft_strchr
 - [ ] ft_strcmp
-- [x] ft_strcspn
-- [x] ft_strdup
+- [ ] ft_strcspn
+- [ ] ft_strdup
 - [ ] ft_strpbrk
 - [ ] ft_strrev
 - [ ] ft_strspn
 - [ ] inter
 - [ ] is_power_of_2
-- [x] last_word
+- [ ] last_word
 - [ ] max
 - [ ] print_bits
 - [ ] reverse_bits
